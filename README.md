@@ -1,5 +1,5 @@
 # docker-hardening-demo
- Docker Hardening Demo
+## Docker Hardening Demo
 A small project for practicing multi-stage, non-root Docker builds —
 useful prep for Azure/AKS + ACR style pipelines.
 Files
