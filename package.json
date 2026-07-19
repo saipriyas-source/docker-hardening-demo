@@ -1,0 +1,12 @@
+{
+  "name": "docker-hardening-demo",
+  "version": "1.0.0",
+  "description": "Small Express app for practicing multi-stage, non-root Docker builds",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
